@@ -3,6 +3,7 @@
 from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
 
+from . import blokbay_status
 from . import shares as S
 from . import wallet as W
 
@@ -13,6 +14,7 @@ class BlokbaySplitPlan(models.Model):
     _order = 'id desc'
 
     name = fields.Char(compute='_compute_name', store=True)
+    blokbay_status_html = fields.Html(string="Status", compute='_compute_blokbay_status', sanitize=False, groups='sales_team.group_sale_manager,base.group_system')
     active = fields.Boolean(default=True)
     company_id = fields.Many2one('res.company', default=lambda self: self.env.company)
     target_ref = fields.Reference(selection='_selection_target', string="Product or Event", required=True)
@@ -29,6 +31,15 @@ class BlokbaySplitPlan(models.Model):
         if 'event.event' in self.env:
             out.append(('event.event', _("Event")))
         return out
+
+    @api.depends_context('uid', 'lang', 'company')
+    def _compute_blokbay_status(self):
+        html = blokbay_status.status_html(self.env) if self.env.user.has_group('sales_team.group_sale_manager') or self.env.is_superuser() else False
+        for plan in self:
+            plan.blokbay_status_html = html
+
+    def action_blokbay_open_provider(self):
+        return blokbay_status.open_provider(self.env)
 
     @api.depends('target_ref')
     def _compute_name(self):

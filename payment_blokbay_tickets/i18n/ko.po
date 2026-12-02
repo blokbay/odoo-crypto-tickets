@@ -30,6 +30,30 @@ msgid "Active"
 msgstr "활성화"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "지갑 추가"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "지금은 Blokbay에 연결할 수 없어 상태를 표시할 수 없습니다. 1분 뒤에 이 페이지를 새로 고치세요."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay가 저장된 비밀 키를 받아들이지 않습니다(교체되었거나 잘못 입력됨). 결제를 만들 수 없습니다."
+
+#. module: payment_blokbay_tickets
 #: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
 msgid "Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first."
 msgstr "제품 또는 이벤트와 파트너의 지갑을 선택하세요. 먼저 Blokbay 결제 공급자에서 기본 지갑을 설정하세요."
@@ -39,6 +63,18 @@ msgstr "제품 또는 이벤트와 파트너의 지갑을 선택하세요. 먼�
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__company_id
 msgid "Company"
 msgstr "회사"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "Blokbay 결제 제공업체에서 Blokbay 계정을 연결하세요(클릭 한 번). 이 모듈은 그 키를 사용합니다."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "연결됨: API 키가 유효합니다."
 
 #. module: payment_blokbay_tickets
 #. odoo-python
@@ -185,6 +221,12 @@ msgid "Last Updated on"
 msgstr "최근 갱신 일자"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "마지막으로 받은 결제: %(amount)s %(currency)s, %(date)s."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
 msgid "Main Wallet (split)"
 msgstr "기본 지갑 (분배)"
@@ -204,6 +246,12 @@ msgstr "기본 지갑"
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "Main wallet: enter an EVM address (0x followed by 40 hexadecimal characters) with the right checksum."
 msgstr "기본 지갑: 올바른 체크섬의 EVM 주소(0x 뒤에 16진수 40자)를 입력하세요."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "1 USD 테스트 결제하기"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__mode
@@ -237,9 +285,32 @@ msgid "New"
 msgstr "신규"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "아직 이 사이트에 도착한 결제 알림이 없습니다. Blokbay 대시보드에서 테스트 이벤트를 보내고 이 페이지를 새로 고치세요."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "아직 받은 결제가 없습니다. 1 USD 실제 테스트 결제를 하고 지갑에 도착하는 것을 확인하세요."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "아직 지갑 주소가 없습니다. 결제받을 주소를 추가하기 전에는 고객이 결제할 수 없습니다."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_reason
 msgid "Not Split Because"
 msgstr "분배되지 않은 이유"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Open the Blokbay payment provider"
+msgstr "Blokbay 결제 제공업체 열기"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__order_id
@@ -311,6 +382,24 @@ msgid "Payment Transaction"
 msgstr "지불 거래"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "결제 알림이 설정되지 않았습니다. Blokbay가 이 사이트의 주소를 모르기 때문에 고객이 돌아올 때만 결제가 확인됩니다."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "결제 알림이 이 사이트가 아닌 다른 사이트(%s)로 전송되고 있습니다."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "결제 알림이 정상 작동합니다. 마지막 이벤트 수신: %s."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__plan_id
 msgid "Plan"
 msgstr "계획"
@@ -347,6 +436,12 @@ msgid "Revenue Split"
 msgstr "수익 분배"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "테스트 이벤트 보내기"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__sequence
 msgid "Sequence"
 msgstr "순서"
@@ -378,9 +473,22 @@ msgstr "티켓 수익을 암호화폐로 분배"
 
 #. module: payment_blokbay_tickets
 #. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__blokbay_status_html
+msgid "Status"
+msgstr "상태"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "The communication with the API failed. Blokbay gave us the following information: %s"
 msgstr "API 통신에 실패했습니다. Blokbay가 제공한 정보: %s"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "이 모듈은 Blokbay 결제 제공업체의 키와 웹훅을 사용합니다. 계정은 그곳에서 한 번(클릭 한 번)만 연결하거나 다시 연결하면 모든 모듈에 적용됩니다."
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.constraint,message:payment_blokbay_tickets.constraint_blokbay_split_plan_target_uniq
@@ -424,6 +532,12 @@ msgstr "주최자 외 최대 6명의 파트너(결제당 지갑 7개). 주최자
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
 msgid "Wallet"
 msgstr "지갑"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "지갑 설정됨: 고객이 %s(으)로 결제할 수 있습니다."
 
 #. module: payment_blokbay_tickets
 #. odoo-python
