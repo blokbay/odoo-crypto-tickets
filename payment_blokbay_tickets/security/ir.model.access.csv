@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_blokbay_split_plan_user,blokbay.split.plan user,model_blokbay_split_plan,sales_team.group_sale_salesman,1,0,0,0
+access_blokbay_split_plan_manager,blokbay.split.plan manager,model_blokbay_split_plan,sales_team.group_sale_manager,1,1,1,1
+access_blokbay_split_share_user,blokbay.split.share user,model_blokbay_split_share,sales_team.group_sale_salesman,1,0,0,0
+access_blokbay_split_share_manager,blokbay.split.share manager,model_blokbay_split_share,sales_team.group_sale_manager,1,1,1,1
+access_blokbay_split_line_user,blokbay.split.line user,model_blokbay_split_line,sales_team.group_sale_salesman,1,0,0,0
+access_blokbay_split_line_manager,blokbay.split.line manager,model_blokbay_split_line,sales_team.group_sale_manager,1,1,1,1

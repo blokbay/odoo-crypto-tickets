@@ -1,0 +1,528 @@
+# Translation of Odoo module payment_blokbay_tickets.
+# Original texts in English; translations by Blokbay (generic Odoo words from Odoo).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: tr\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.payment_provider_form_blokbay_split
+msgid "0x..."
+msgstr "0x..."
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "0x... (empty = main wallet)"
+msgstr "0x... (boş = ana cüzdan)"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__active
+msgid "Active"
+msgstr "Etkin"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
+msgid "Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first."
+msgstr "Bir ürün veya etkinlik ve ortakların cüzdanlarını seçin. Önce Blokbay ödeme sağlayıcısında ana cüzdanı ayarlayın."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__company_id
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__company_id
+msgid "Company"
+msgstr "Firma"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
+msgid "Could not establish the connection to the API."
+msgstr "API ile bağlantı kurulamadı."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__create_uid
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__create_uid
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__create_date
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__create_date
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model,name:payment_blokbay_tickets.model_blokbay_split_plan
+msgid "Crypto Revenue Split"
+msgstr "Kripto gelir paylaşımı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model,name:payment_blokbay_tickets.model_blokbay_split_share
+msgid "Crypto Revenue Split Partner"
+msgstr "Kripto gelir paylaşımı ortağı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model,name:payment_blokbay_tickets.model_blokbay_split_line
+msgid "Crypto Revenue Split Summary"
+msgstr "Kripto gelir paylaşımı özeti"
+
+#. module: payment_blokbay_tickets
+#: model:ir.actions.act_window,name:payment_blokbay_tickets.action_blokbay_split_plans
+#: model:ir.ui.menu,name:payment_blokbay_tickets.menu_blokbay_split_plans
+msgid "Crypto Revenue Splits"
+msgstr "Kripto gelir paylaşımları"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.sale_order_form_blokbay_split
+msgid "Crypto Split"
+msgstr "Kripto paylaşım"
+
+#. module: payment_blokbay_tickets
+#: model:ir.actions.act_window,name:payment_blokbay_tickets.action_blokbay_split_lines
+#: model:ir.ui.menu,name:payment_blokbay_tickets.menu_blokbay_split_lines
+msgid "Crypto Split by Event"
+msgstr "Etkinliğe göre kripto paylaşım"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "Crypto tickets: this order is not split automatically (%(reason)s). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %(parts)s"
+msgstr "Kripto biletler: bu sipariş otomatik olarak paylaştırılmaz (%(reason)s). Ödemenin tamamı Blokbay hesabınızın cüzdanına gider; bu payları kendiniz ödeyin: %(parts)s"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__currency_id
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
+msgid "Currency"
+msgstr "Kur"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__date
+msgid "Date"
+msgstr "Tarih"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__display_name
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__display_name
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_blokbay_split_share__wallet
+msgid "EVM address (0x...), the same on every network."
+msgstr "EVM adresi (0x...), tüm ağlarda aynıdır."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_blokbay_split_plan__organizer_wallet
+msgid "EVM address (0x...). Empty = main wallet of the Blokbay payment provider."
+msgstr "EVM adresi (0x...). Boş = Blokbay ödeme sağlayıcısının ana cüzdanı."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
+msgid "EVM address of your Blokbay account (0x...). Needed to split ticket revenue: it receives the organizer part when no organizer wallet is set, shipping and every product without a revenue split."
+msgstr "Blokbay hesabınızın EVM adresi (0x...). Bilet gelirini paylaştırmak için gerekir: organizatör cüzdanı yoksa organizatörün payını, kargoyu ve gelir paylaşımı olmayan her ürünü alır."
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Each wallet receives its part minus the same 1% at the moment of payment, through the split of the Blokbay API."
+msgstr "Her cüzdan, ödeme anında Blokbay API'nin paylaşımıyla aynı %1 düşülmüş payını alır."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "Event"
+msgstr "Etkinlik"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__event_key
+msgid "Event Key"
+msgstr "Etkinlik anahtarı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__event_name
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
+msgid "Event or Product"
+msgstr "Etkinlik veya ürün"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_blokbay_split_share__name
+msgid "For example the venue, the artist or the promoter."
+msgstr "Örneğin mekân, sanatçı veya organizasyon şirketi."
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
+msgid "Group By"
+msgstr "Grupla"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__id
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__id
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__write_uid
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__write_uid
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__write_date
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__write_date
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
+msgid "Main Wallet (split)"
+msgstr "Ana cüzdan (paylaşım)"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_name
+msgid "Main Wallet Name"
+msgstr "Ana cüzdan adı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields.selection,name:payment_blokbay_tickets.selection__blokbay_split_line__mode__main
+msgid "Main wallet"
+msgstr "Ana cüzdan"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
+msgid "Main wallet: enter an EVM address (0x followed by 40 hexadecimal characters) with the right checksum."
+msgstr "Ana cüzdan: doğru sağlama toplamına sahip bir EVM adresi girin (0x ve ardından 40 onaltılık karakter)."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__mode
+msgid "Mode"
+msgstr "Şekli"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__name
+msgid "Name"
+msgstr "Adı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_payment_provider__blokbay_main_name
+msgid "Name shown for the main wallet in the split."
+msgstr "Paylaşımda ana cüzdan için gösterilen ad."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_blokbay_split_plan__organizer_name
+msgid "Name shown for the organizer, who receives what the partners leave."
+msgstr "Ortaklardan kalanı alan organizatör için gösterilen ad."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__amount
+msgid "Net Amount"
+msgstr "Net tutar"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "New"
+msgstr "Yeni"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_reason
+msgid "Not Split Because"
+msgstr "Paylaştırılmama nedeni"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__order_id
+msgid "Order"
+msgstr "Sipariş"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Orders below 10 USD (or the equivalent), or with a part below 1 USD, are paid in full to the main wallet and the order gets a note with the parts to pay by hand."
+msgstr "10 USD (veya karşılığı) altındaki siparişler ya da 1 USD altında payı olan siparişler tamamen ana cüzdana ödenir ve siparişe elle ödenecek payları içeren bir not eklenir."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__organizer_name
+msgid "Organizer"
+msgstr "Düzenleyen"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__organizer_share
+msgid "Organizer Share (%)"
+msgstr "Organizatör payı (%)"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__organizer_wallet
+msgid "Organizer Wallet"
+msgstr "Organizatör cüzdanı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields.selection,name:payment_blokbay_tickets.selection__blokbay_split_line__mode__auto
+msgid "Paid automatically"
+msgstr "Otomatik ödendi"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__settled
+msgid "Paid by hand"
+msgstr "Elle ödendi"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields.selection,name:payment_blokbay_tickets.selection__payment_transaction__blokbay_split_mode__single
+msgid "Paid in full"
+msgstr "Tamamı ödendi"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__name
+msgid "Partner"
+msgstr "İş Ortağı"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "Partner %s"
+msgstr "Ortak %s"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__share_ids
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_list
+msgid "Partners"
+msgstr "Partnerler"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model,name:payment_blokbay_tickets.model_payment_provider
+msgid "Payment Provider"
+msgstr "Ödeme Sağlayıcı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model,name:payment_blokbay_tickets.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Ödeme İşlemi"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__plan_id
+msgid "Plan"
+msgstr "Planla"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "Product"
+msgstr "Ürün"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__target_ref
+msgid "Product or Event"
+msgstr "Ürün veya etkinlik"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__quantity
+msgid "Qty"
+msgstr "Miktar"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__reason
+msgid "Reason"
+msgstr "Sebep"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__recipient
+msgid "Recipient"
+msgstr "Alıcı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_mode
+msgid "Revenue Split"
+msgstr "Gelir paylaşımı"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__sequence
+msgid "Sequence"
+msgstr "Sıralama"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__share
+msgid "Share (%)"
+msgstr "Pay (%)"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_plan
+msgid "Split Details"
+msgstr "Paylaşım ayrıntıları"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_split_off_until
+msgid "Split Paused Until"
+msgstr "Paylaşım şu tarihe kadar durduruldu"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields.selection,name:payment_blokbay_tickets.selection__payment_transaction__blokbay_split_mode__split
+msgid "Split automatically"
+msgstr "Otomatik paylaştırıldı"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
+msgid "Split ticket revenue in crypto"
+msgstr "Bilet gelirini kriptoyla paylaştırın"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
+msgid "The communication with the API failed. Blokbay gave us the following information: %s"
+msgstr "API ile iletişim başarısız oldu. Blokbay şu bilgiyi verdi: %s"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.constraint,message:payment_blokbay_tickets.constraint_blokbay_split_plan_target_uniq
+msgid "This product or event already has a revenue split."
+msgstr "Bu ürün veya etkinliğin zaten bir gelir paylaşımı var."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,help:payment_blokbay_tickets.field_blokbay_split_line__settled
+msgid "Tick when you have sent this part yourself."
+msgstr "Bu payı kendiniz gönderdiğinizde işaretleyin."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__ticket
+msgid "Tickets"
+msgstr "Biletler"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields.selection,name:payment_blokbay_tickets.selection__blokbay_split_line__mode__manual
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
+msgid "To pay by hand"
+msgstr "Elle ödenecek"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_list
+msgid "Total"
+msgstr "Toplam"
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__transaction_id
+msgid "Transaction"
+msgstr "İşlem"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Up to 6 partners besides the organizer (7 wallets in one payment). The organizer receives what the partners leave."
+msgstr "Organizatöre ek olarak en fazla 6 ortak (bir ödemede 7 cüzdan). Organizatör ortaklardan kalanı alır."
+
+#. module: payment_blokbay_tickets
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__wallet
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__wallet
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
+msgid "Wallet"
+msgstr "Cüzdan"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "a share is below 1 USD (or the equivalent)"
+msgstr "bir pay 1 USD'nin (veya karşılığının) altında"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "a wallet is blocked by the issuer of the coin"
+msgstr "bir cüzdan coin'in ihraççısı tarafından engellenmiş"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "at most 6 partners besides the organizer"
+msgstr "organizatöre ek olarak en fazla 6 ortak"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "automatic split is not active on your Blokbay account yet"
+msgstr "Blokbay hesabınızda otomatik paylaşım henüz etkin değil"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "more than 7 wallets in one order"
+msgstr "bir siparişte 7'den fazla cüzdan"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "the main wallet is not set in the Blokbay payment provider"
+msgstr "Blokbay ödeme sağlayıcısında ana cüzdan ayarlanmamış"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "the order is below 10 USD (or the equivalent)"
+msgstr "sipariş 10 USD'nin (veya karşılığının) altında"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "the order total is lower than its lines"
+msgstr "sipariş toplamı satırlarından düşük"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the same wallet appears twice"
+msgstr "aynı cüzdan iki kez yer alıyor"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the share must be more than 0 and less than 100, with at most 2 decimals"
+msgstr "pay 0'dan büyük ve 100'den küçük olmalı, en fazla 2 ondalık basamakla"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the shares of the partners add up to more than 100%"
+msgstr "ortakların payları toplamı 100'ü aşıyor"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "the split was refused by Blokbay"
+msgstr "paylaşım Blokbay tarafından reddedildi"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the wallet has a wrong checksum (check upper and lower case letters)"
+msgstr "cüzdanın sağlama toplamı yanlış (büyük ve küçük harfleri kontrol edin)"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the wallet is missing"
+msgstr "cüzdan eksik"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the wallet is not an EVM address (0x followed by 40 hexadecimal characters)"
+msgstr "cüzdan bir EVM adresi değil (0x ve ardından 40 onaltılık karakter)"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/payment_transaction.py:0
+msgid "the whole order goes to one wallet that is not the main wallet"
+msgstr "siparişin tamamı ana cüzdan olmayan tek bir cüzdana gidiyor"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/split_plan.py:0
+msgid "the zero address cannot receive payments"
+msgstr "sıfır adresi ödeme alamaz"
