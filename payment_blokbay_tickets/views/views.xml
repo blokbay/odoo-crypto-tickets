@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="blokbay_split_plan_list" model="ir.ui.view">
+        <field name="name">blokbay.split.plan.list</field>
+        <field name="model">blokbay.split.plan</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="organizer_name"/>
+                <field name="organizer_share"/>
+                <field name="share_ids" widget="many2many_tags" string="Partners"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="blokbay_split_plan_form" model="ir.ui.view">
+        <field name="name">blokbay.split.plan.form</field>
+        <field name="model">blokbay.split.plan</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="target_ref" options="{'no_create': True}"/>
+                            <field name="organizer_name"/>
+                            <field name="organizer_wallet" placeholder="0x... (empty = main wallet)"/>
+                            <field name="organizer_share"/>
+                        </group>
+                        <group>
+                            <field name="active" widget="boolean_toggle"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <field name="share_ids">
+                        <list editable="bottom">
+                            <field name="sequence" widget="handle"/>
+                            <field name="name"/>
+                            <field name="wallet" placeholder="0x..."/>
+                            <field name="share"/>
+                        </list>
+                    </field>
+                    <p class="text-muted">Up to 6 partners besides the organizer (7 wallets in one payment). The organizer receives what the partners leave.</p>
+                    <p class="text-muted">Each wallet receives its part minus the same 1% at the moment of payment, through the split of the Blokbay API.</p>
+                    <p class="text-muted">Orders below 10 USD (or the equivalent), or with a part below 1 USD, are paid in full to the main wallet and the order gets a note with the parts to pay by hand.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_blokbay_split_plans" model="ir.actions.act_window">
+        <field name="name">Crypto Revenue Splits</field>
+        <field name="res_model">blokbay.split.plan</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Split ticket revenue in crypto</p>
+            <p>Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first.</p>
+        </field>
+    </record>
+
+    <record id="blokbay_split_line_list" model="ir.ui.view">
+        <field name="name">blokbay.split.line.list</field>
+        <field name="model">blokbay.split.line</field>
+        <field name="arch" type="xml">
+            <list editable="bottom" create="0" decoration-warning="mode == 'manual' and not settled">
+                <field name="date" readonly="1"/>
+                <field name="event_name" readonly="1"/>
+                <field name="order_id" readonly="1"/>
+                <field name="quantity" readonly="1" sum="Total"/>
+                <field name="recipient" readonly="1"/>
+                <field name="wallet" readonly="1"/>
+                <field name="amount" readonly="1" sum="Total"/>
+                <field name="currency_id" readonly="1" optional="show"/>
+                <field name="mode" readonly="1"/>
+                <field name="reason" readonly="1" optional="hide"/>
+                <field name="settled" invisible="mode != 'manual'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="blokbay_split_line_pivot" model="ir.ui.view">
+        <field name="name">blokbay.split.line.pivot</field>
+        <field name="model">blokbay.split.line</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="event_name" type="row"/>
+                <field name="recipient" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="blokbay_split_line_search" model="ir.ui.view">
+        <field name="name">blokbay.split.line.search</field>
+        <field name="model">blokbay.split.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="event_name"/>
+                <field name="wallet"/>
+                <field name="order_id"/>
+                <filter name="to_pay" string="To pay by hand" domain="[('mode', '=', 'manual'), ('settled', '=', False)]"/>
+                <group expand="1" string="Group By">
+                    <filter name="by_event" string="Event or Product" context="{'group_by': 'event_name'}"/>
+                    <filter name="by_wallet" string="Wallet" context="{'group_by': 'wallet'}"/>
+                    <filter name="by_currency" string="Currency" context="{'group_by': 'currency_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_blokbay_split_lines" model="ir.actions.act_window">
+        <field name="name">Crypto Split by Event</field>
+        <field name="res_model">blokbay.split.line</field>
+        <field name="view_mode">list,pivot</field>
+        <field name="context">{'search_default_by_event': 1, 'search_default_by_currency': 1}</field>
+    </record>
+
+    <record id="sale_order_form_blokbay_split" model="ir.ui.view">
+        <field name="name">sale.order.form.blokbay.split</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="%(action_blokbay_split_lines)d" type="action" class="oe_stat_button" icon="fa-share-alt"
+                        context="{'search_default_order_id': id, 'search_default_by_event': 0}" string="Crypto Split"/>
+            </div>
+        </field>
+    </record>
+
+    <record id="payment_provider_form_blokbay_split" model="ir.ui.view">
+        <field name="name">payment.provider.form.blokbay.split</field>
+        <field name="model">payment.provider</field>
+        <field name="inherit_id" ref="payment_blokbay.payment_provider_form"/>
+        <field name="arch" type="xml">
+            <group name="blokbay_credentials" position="inside">
+                <field name="blokbay_main_wallet" placeholder="0x..."/>
+                <field name="blokbay_main_name"/>
+            </group>
+        </field>
+    </record>
+
+    <menuitem id="menu_blokbay_split_plans" name="Crypto Revenue Splits" parent="sale.menu_sale_config" action="action_blokbay_split_plans" sequence="91"/>
+    <menuitem id="menu_blokbay_split_lines" name="Crypto Split by Event" parent="sale.menu_sale_report" action="action_blokbay_split_lines" sequence="90"/>
+</odoo>

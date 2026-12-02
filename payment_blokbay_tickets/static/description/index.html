@@ -1,0 +1,30 @@
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan">Crypto Tickets Split for Odoo: sell tickets in USDT and USDC and split the revenue at checkout</h2>
+    <h3 class="oe_slogan">Organizer, venue, artists and partners each receive their part in the same payment, up to 7 wallets</h3>
+    <div class="oe_span12"><img class="oe_demo oe_picture oe_screenshot" src="banner.png" alt="Blokbay Crypto Tickets Split"></div>
+  </div>
+</section>
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <div class="oe_span12">
+      <h3>How it works</h3>
+      <ul>
+        <li>Create a revenue split for a product or, with Odoo Events (event_sale or website_event_sale), for an event: up to 6 partners
+        besides the organizer, with the share of each one. Wallets are checked (EIP-55) and the shares cannot exceed 100%.</li>
+        <li>The organizer receives what the partners leave; without an organizer wallet that part goes to the main wallet of your
+        Blokbay account, together with shipping and every product without a split.</li>
+        <li>At checkout the Blokbay payment carries the split: each wallet receives its part minus the same 1%, in the same transaction.
+        Rounding is exact: the parts always add up to the amount paid.</li>
+        <li>When an order cannot be split (below 10 USD or the equivalent, a part below 1 USD, split not active on the account), it is
+        paid in full to the main wallet and the order gets a note with the parts to pay by hand.</li>
+        <li>Summary per event or product: what each wallet received or must be paid by hand, with totals and a pivot view.</li>
+        <li>A paid payment whose recipients differ from those sent is never marked as paid.</li>
+      </ul>
+      <h3>Requirements</h3>
+      <p>The Blokbay crypto payment gateway (module payment_blokbay, "Crypto Payment Gateway"), with the main wallet set in the
+      provider: same keys and same webhook URL. Automatic split must be active on your Blokbay account.</p>
+      <p>Support: <a href="mailto:mail@blokbay.com">mail@blokbay.com</a> - <a href="https://blokbay.com">blokbay.com</a></p>
+    </div>
+  </div>
+</section>
