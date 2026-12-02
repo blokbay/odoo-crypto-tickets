@@ -30,6 +30,30 @@ msgid "Active"
 msgstr "Đang hoạt động"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "Thêm ví của bạn"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Hiện không thể liên lạc với Blokbay nên không hiển thị được trạng thái. Hãy tải lại trang này sau một phút."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay không chấp nhận khóa bí mật đã lưu (khóa đã bị thay hoặc nhập sai): không thể tạo thanh toán."
+
+#. module: payment_blokbay_tickets
 #: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
 msgid "Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first."
 msgstr "Chọn một sản phẩm hoặc sự kiện và ví của các đối tác. Trước tiên hãy đặt ví chính trong nhà cung cấp thanh toán Blokbay."
@@ -39,6 +63,18 @@ msgstr "Chọn một sản phẩm hoặc sự kiện và ví của các đối t
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__company_id
 msgid "Company"
 msgstr "Công ty"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "Hãy kết nối tài khoản Blokbay trong nhà cung cấp thanh toán Blokbay (một cú nhấp): mô-đun này dùng khóa của nó."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "Đã kết nối: các khóa API hợp lệ."
 
 #. module: payment_blokbay_tickets
 #. odoo-python
@@ -185,6 +221,12 @@ msgid "Last Updated on"
 msgstr "Cập nhật lần cuối vào"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "Khoản thanh toán gần nhất đã nhận: %(amount)s %(currency)s vào %(date)s."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
 msgid "Main Wallet (split)"
 msgstr "Ví chính (chia tiền)"
@@ -204,6 +246,12 @@ msgstr "Ví chính"
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "Main wallet: enter an EVM address (0x followed by 40 hexadecimal characters) with the right checksum."
 msgstr "Ví chính: nhập địa chỉ EVM (0x theo sau là 40 ký tự thập lục phân) có checksum đúng."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "Thực hiện thanh toán thử 1 USD"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__mode
@@ -237,9 +285,32 @@ msgid "New"
 msgstr "Mới"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Chưa có thông báo thanh toán nào tới trang web này. Hãy gửi một sự kiện thử từ bảng điều khiển Blokbay rồi tải lại trang này."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Chưa nhận được khoản thanh toán nào. Hãy thực hiện một khoản thanh toán thử thật 1 USD và xem nó về ví của bạn."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Chưa có địa chỉ ví: khách hàng không thể thanh toán cho đến khi bạn thêm địa chỉ nhận tiền."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_reason
 msgid "Not Split Because"
 msgstr "Không chia vì"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Open the Blokbay payment provider"
+msgstr "Mở nhà cung cấp thanh toán Blokbay"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__order_id
@@ -311,6 +382,24 @@ msgid "Payment Transaction"
 msgstr "Giao dịch thanh toán"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Thông báo thanh toán chưa được thiết lập: Blokbay không biết địa chỉ của trang web này, nên thanh toán chỉ được xác nhận khi khách hàng quay lại."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Thông báo thanh toán được gửi tới một trang web khác (%s), không phải trang này."
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "Thông báo thanh toán hoạt động: sự kiện gần nhất nhận lúc %s."
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__plan_id
 msgid "Plan"
 msgstr "Kế hoạch"
@@ -347,6 +436,12 @@ msgid "Revenue Split"
 msgstr "Chia doanh thu"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "Gửi sự kiện thử"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__sequence
 msgid "Sequence"
 msgstr "Trình tự"
@@ -378,9 +473,22 @@ msgstr "Chia doanh thu vé bằng crypto"
 
 #. module: payment_blokbay_tickets
 #. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__blokbay_status_html
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "The communication with the API failed. Blokbay gave us the following information: %s"
 msgstr "Giao tiếp với API thất bại. Blokbay cung cấp thông tin sau: %s"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "Mô-đun này dùng khóa và webhook của nhà cung cấp thanh toán Blokbay: hãy kết nối hoặc kết nối lại tài khoản ở đó (một cú nhấp), một lần cho tất cả."
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.constraint,message:payment_blokbay_tickets.constraint_blokbay_split_plan_target_uniq
@@ -424,6 +532,12 @@ msgstr "Tối đa 6 đối tác ngoài ban tổ chức (7 ví trong một lần 
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
 msgid "Wallet"
 msgstr "Ví"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Đã thiết lập ví: khách hàng của bạn có thể thanh toán bằng %s."
 
 #. module: payment_blokbay_tickets
 #. odoo-python

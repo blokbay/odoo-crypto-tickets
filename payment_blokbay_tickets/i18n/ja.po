@@ -30,6 +30,30 @@ msgid "Active"
 msgstr "有効"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "ウォレットを追加"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "現在 Blokbay に接続できないため、ステータスを表示できません。1 分後にこのページを再読み込みしてください。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "保存されているシークレットキーを Blokbay が受け付けません（置き換えられたか、入力に誤りがあります）。支払いを作成できません。"
+
+#. module: payment_blokbay_tickets
 #: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
 msgid "Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first."
 msgstr "商品またはイベントとパートナーのウォレットを選択してください。先に Blokbay 決済プロバイダーでメインウォレットを設定してください。"
@@ -39,6 +63,18 @@ msgstr "商品またはイベントとパートナーのウォレットを選択
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__company_id
 msgid "Company"
 msgstr "会社"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "Blokbay 決済プロバイダーで Blokbay アカウントを接続してください（ワンクリック）。このモジュールはそのキーを使います。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "接続済み：API キーは有効です。"
 
 #. module: payment_blokbay_tickets
 #. odoo-python
@@ -185,6 +221,12 @@ msgid "Last Updated on"
 msgstr "最終更新日"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "最後に受け取った支払い：%(amount)s %(currency)s（%(date)s）。"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
 msgid "Main Wallet (split)"
 msgstr "メインウォレット（分配）"
@@ -204,6 +246,12 @@ msgstr "メインウォレット"
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "Main wallet: enter an EVM address (0x followed by 40 hexadecimal characters) with the right checksum."
 msgstr "メインウォレット：正しいチェックサムの EVM アドレス（0x と 16 進数 40 文字）を入力してください。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "1 USD のテスト支払いを行う"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__mode
@@ -237,9 +285,32 @@ msgid "New"
 msgstr "新規"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "このサイトにはまだ支払い通知が届いていません。Blokbay ダッシュボードからテストイベントを送信し、このページを再読み込みしてください。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "まだ支払いを受け取っていません。1 USD の実際のテスト支払いを行い、ウォレットに届くのを確認してください。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "ウォレットアドレスが未設定です。受取先アドレスを追加するまで、お客様は支払えません。"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_reason
 msgid "Not Split Because"
 msgstr "分配されなかった理由"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Open the Blokbay payment provider"
+msgstr "Blokbay の決済プロバイダーを開く"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__order_id
@@ -311,6 +382,24 @@ msgid "Payment Transaction"
 msgstr "支払取引"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "支払い通知が設定されていません。Blokbay がこのサイトのアドレスを把握していないため、支払いはお客様が戻ったときにのみ確認されます。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "支払い通知はこのサイトではなく、別のサイト（%s）に送られています。"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "支払い通知は正常です：最後のイベント受信日時 %s。"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__plan_id
 msgid "Plan"
 msgstr "計画"
@@ -347,6 +436,12 @@ msgid "Revenue Split"
 msgstr "売上分配"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "テストイベントを送信"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__sequence
 msgid "Sequence"
 msgstr "シーケンス"
@@ -378,9 +473,22 @@ msgstr "チケット売上を暗号資産で分配"
 
 #. module: payment_blokbay_tickets
 #. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__blokbay_status_html
+msgid "Status"
+msgstr "状態"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "The communication with the API failed. Blokbay gave us the following information: %s"
 msgstr "API との通信に失敗しました。Blokbay からの情報：%s"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "このモジュールは Blokbay 決済プロバイダーのキーと webhook を使います。アカウントの接続や再接続はそちらで一度（ワンクリック）行えば、すべてに適用されます。"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.constraint,message:payment_blokbay_tickets.constraint_blokbay_split_plan_target_uniq
@@ -424,6 +532,12 @@ msgstr "主催者のほかに最大 6 パートナー（1 回の支払いで 7 �
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
 msgid "Wallet"
 msgstr "ウォレット"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "ウォレット設定済み：お客様は %s で支払えます。"
 
 #. module: payment_blokbay_tickets
 #. odoo-python

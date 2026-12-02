@@ -30,6 +30,30 @@ msgid "Active"
 msgstr "सक्रिय"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "अपना वॉलेट जोड़ें"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "अभी Blokbay से संपर्क नहीं हो पा रहा, इसलिए स्थिति नहीं दिखाई जा सकती। एक मिनट बाद यह पेज फिर लोड करें।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay सहेजी गई गुप्त कुंजी स्वीकार नहीं करता (वह बदल दी गई है या गलत लिखी गई है): भुगतान नहीं बनाए जा सकते।"
+
+#. module: payment_blokbay_tickets
 #: model_terms:ir.actions.act_window,help:payment_blokbay_tickets.action_blokbay_split_plans
 msgid "Choose a product or an event and the wallets of the partners. Set the main wallet in the Blokbay payment provider first."
 msgstr "कोई उत्पाद या इवेंट और भागीदारों के वॉलेट चुनें। पहले Blokbay भुगतान प्रदाता में मुख्य वॉलेट सेट करें।"
@@ -39,6 +63,18 @@ msgstr "कोई उत्पाद या इवेंट और भागी�
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__company_id
 msgid "Company"
 msgstr "संस्था"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "अपना Blokbay खाता Blokbay भुगतान प्रदाता में कनेक्ट करें (एक क्लिक में): यह मॉड्यूल उसकी कुंजियों का उपयोग करता है।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "जुड़ा हुआ: API कुंजियां मान्य हैं।"
 
 #. module: payment_blokbay_tickets
 #. odoo-python
@@ -185,6 +221,12 @@ msgid "Last Updated on"
 msgstr "आखिरी बार अपडेट हुआ"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "आखिरी प्राप्त भुगतान: %(amount)s %(currency)s, %(date)s को।"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_provider__blokbay_main_wallet
 msgid "Main Wallet (split)"
 msgstr "मुख्य वॉलेट (बंटवारा)"
@@ -204,6 +246,12 @@ msgstr "मुख्य वॉलेट"
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "Main wallet: enter an EVM address (0x followed by 40 hexadecimal characters) with the right checksum."
 msgstr "मुख्य वॉलेट: सही चेकसम वाला EVM पता डालें (0x के बाद 40 हेक्साडेसिमल अक्षर)।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "1 USD का परीक्षण भुगतान करें"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__mode
@@ -237,9 +285,32 @@ msgid "New"
 msgstr "नया"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "इस साइट पर अभी तक कोई भुगतान सूचना नहीं पहुंची। अपने Blokbay डैशबोर्ड से एक परीक्षण इवेंट भेजें और यह पेज फिर लोड करें।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "अभी तक कोई भुगतान नहीं मिला। 1 USD का असली परीक्षण भुगतान करें और उसे अपने वॉलेट में आते देखें।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "अभी कोई वॉलेट पता नहीं है: जब तक आप वह पता नहीं जोड़ते जहां आपको भुगतान चाहिए, ग्राहक भुगतान नहीं कर सकते।"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_payment_transaction__blokbay_split_reason
 msgid "Not Split Because"
 msgstr "इस कारण नहीं बंटा"
+
+#. module: payment_blokbay_tickets
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_plan_form
+msgid "Open the Blokbay payment provider"
+msgstr "Blokbay भुगतान प्रदाता खोलें"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_line__order_id
@@ -311,6 +382,24 @@ msgid "Payment Transaction"
 msgstr "पेमेंट ट्रांज़ैक्शन"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "भुगतान सूचनाएं सेट नहीं हैं: Blokbay को इस साइट का पता नहीं मालूम, इसलिए भुगतान की पुष्टि तभी होती है जब ग्राहक वापस आता है।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "भुगतान सूचनाएं किसी दूसरी साइट (%s) पर जा रही हैं, इस साइट पर नहीं।"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "भुगतान सूचनाएं काम कर रही हैं: आखिरी इवेंट %s को मिला।"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__plan_id
 msgid "Plan"
 msgstr "प्लान"
@@ -347,6 +436,12 @@ msgid "Revenue Split"
 msgstr "आय का बंटवारा"
 
 #. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "परीक्षण इवेंट भेजें"
+
+#. module: payment_blokbay_tickets
 #: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_share__sequence
 msgid "Sequence"
 msgstr "अनुक्रम"
@@ -378,9 +473,22 @@ msgstr "टिकट आय को क्रिप्टो में बां�
 
 #. module: payment_blokbay_tickets
 #. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_tickets.field_blokbay_split_plan__blokbay_status_html
+msgid "Status"
+msgstr "स्थिति"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
 #: code:addons/payment_blokbay_tickets/models/payment_provider.py:0
 msgid "The communication with the API failed. Blokbay gave us the following information: %s"
 msgstr "API से संपर्क विफल रहा। Blokbay ने यह जानकारी दी: %s"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "यह मॉड्यूल Blokbay भुगतान प्रदाता की कुंजियों और webhook का उपयोग करता है: अपना खाता वहीं (एक क्लिक में) कनेक्ट या दोबारा कनेक्ट करें, सभी के लिए एक बार।"
 
 #. module: payment_blokbay_tickets
 #: model:ir.model.constraint,message:payment_blokbay_tickets.constraint_blokbay_split_plan_target_uniq
@@ -424,6 +532,12 @@ msgstr "आयोजक के अलावा अधिकतम 6 भागी
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_tickets.blokbay_split_line_search
 msgid "Wallet"
 msgstr "वॉलेट"
+
+#. module: payment_blokbay_tickets
+#. odoo-python
+#: code:addons/payment_blokbay_tickets/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "वॉलेट सेट है: आपके ग्राहक %s से भुगतान कर सकते हैं।"
 
 #. module: payment_blokbay_tickets
 #. odoo-python

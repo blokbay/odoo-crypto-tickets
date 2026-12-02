@@ -204,3 +204,15 @@ class TestCryptoTickets(PaymentCommon):
         lines = self.env['blokbay.split.line'].search([('transaction_id', '=', tx.id)])
         self.assertEqual(set(lines.mapped('event_name')), {'Summer Fest'})
         self.assertTrue(all(lines.mapped('ticket')))
+
+    def test_status_panel(self):
+        """ The status of the account is shown (no key, no connection of its own) with a button that opens the Blokbay provider. """
+        provider = self.provider
+        provider.write({'state': 'disabled', 'blokbay_secret_key': False})
+        plan = self.env['blokbay.split.plan'].new({})
+        html = plan.blokbay_status_html
+        self.assertIn('id="blokbay-connect-shared"', html)
+        self.assertNotIn('id="blokbay-status"', html)
+        self.assertNotIn('blokbay-connect-button', html)
+        action = plan.action_blokbay_open_provider()
+        self.assertEqual((action['res_model'], action['res_id']), ('payment.provider', provider.id))
